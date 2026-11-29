@@ -8,7 +8,7 @@
   ...
 }: {
   imports = [
-    inputs.nvf.homeManagerModules.default
+    inputs.nvf.homeModules.default
     (import ./languages/nix.nix {inherit den home;})
     ./languages/lua.nix
     ./languages/shell.nix
