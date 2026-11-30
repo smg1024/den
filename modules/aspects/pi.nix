@@ -28,6 +28,8 @@
           "npm:@juicesharp/rpiv-todo"
           "git:github.com/smg1024/jev-router"
           "npm:@tintinweb/pi-subagents"
+          "npm:@dietrichgebert/ponytail"
+          "npm:modern-web-guidance"
         ];
       };
     };
