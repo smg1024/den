@@ -113,6 +113,7 @@ in
           (workspaceRule "dev.zed.Zed-Nightly" "1")
           (workspaceRule "com.jetbrains.datagrip" "1")
           (workspaceRule "dev.herdr.app" "1")
+          (workspaceRule "com.superlogical.rex" "1")
           (workspaceRule "at.studio.AsideBrowser" "2")
           (workspaceRule "com.google.Chrome" "2")
           (workspaceRule "com.anthropic.claudefordesktop" "3")

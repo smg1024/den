@@ -17,6 +17,6 @@ return {
 	t = "com.mitchellh.ghostty",
 	v = "com.google.Chrome",
 	x = "com.apple.dt.Xcode",
-	y = "dev.herdr.app",
+	y = "com.superlogical.rex",
 	z = "com.google.android.studio",
 }
