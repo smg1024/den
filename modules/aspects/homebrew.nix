@@ -59,6 +59,7 @@
         "kekaexternalhelper"
         "logi-options+"
         "postmelee/tap/alhangeul"
+        "rex-app"
         "snapzy"
         "stats"
         "tailscale-app"
