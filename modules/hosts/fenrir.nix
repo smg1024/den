@@ -12,6 +12,9 @@
     ];
 
     darwin.homebrew = {
+      taps = [
+        "nolight132/tap"
+      ];
       masApps = {
         Xcode = 497799835;
       };
@@ -19,7 +22,7 @@
       casks = [
         "android-studio"
         "discord"
-        "nolight132/tap/sonora"
+        "sonora"
         "telegram"
       ];
     };

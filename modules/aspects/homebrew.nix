@@ -34,6 +34,11 @@
         Keynote = 361285480;
       };
 
+      taps = [
+        "anomalyco/tap"
+        "postmelee/tap"
+      ];
+
       brews = [
         "cue"
         "mole"
@@ -43,8 +48,7 @@
       ];
 
       casks = [
-        "tinycast"
-        "anomalyco/tap/hex"
+        "alhangeul"
         "aside"
         "batfi"
         "chatgpt"
@@ -52,18 +56,19 @@
         "claude-code@latest"
         "codex"
         "codexbar"
-        "herdr-app"
         "google-chrome"
+        "herdr-app"
+        "hex"
         "iina"
         "keka"
         "kekaexternalhelper"
         "logi-options+"
-        "postmelee/tap/alhangeul"
         "rex-app"
         "snapzy"
         "stats"
         "tailscale-app"
         "thaw@beta"
+        "tinycast"
       ];
     };
   };
